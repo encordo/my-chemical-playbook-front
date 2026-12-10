@@ -43,6 +43,35 @@
 .imgFront {
     width: 50%;
 }
+.experimentGrid{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+.experimentCard{
+    border: 1px solid black;
+    margin: 1rem;
+    padding: 1rem;
+    width: 20%;
+
+}
+.experimentCard div{
+    margin-bottom: 1rem;
+}
+.experimentCard .exParam{
+    font-weight: bold;
+}
+.experimentCard .exValue{
+    font-style: italic;
+}
+
+.formClass{
+    display: flex;
+    flex-direction: column;
+}
+.formClass label{
+    display: block;
+}
 
 .footerClass{
     text-align: center;

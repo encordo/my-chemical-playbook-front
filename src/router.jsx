@@ -3,6 +3,9 @@ import { createBrowserRouter } from 'react-router';
 import Root from './pages/Root';
 import ErrorPage from './pages/ErrorPage';
 import LandingPage from './pages/LandingPage';
+import Register from './pages/Register';
+import Login from './pages/Login';
+import ListExperiments from './pages/ListExperiments';
 const router = createBrowserRouter([
     {
         path: '/',
@@ -10,7 +13,9 @@ const router = createBrowserRouter([
         errorElement: <ErrorPage />,
         children: [
             { index: true, element: <LandingPage /> },
-            //{ path: 'sobre', element: <Sobre /> },
+            { path: 'register', element: <Register /> },
+            { path: 'login', element: <Login /> },
+            { path: 'list', element: <ListExperiments/>}
         ],
     },
 ]);

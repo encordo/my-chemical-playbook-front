@@ -8,8 +8,9 @@ function HeaderComp(){
             <img src={logo} alt="My Chemical Playbook" className='imgLogo' />
             <nav className='headerNav'>
                 <ul>
-                    <li><Link>Registro</Link></li>
-                    <li><Link>Login</Link></li>
+                    <li><Link to="/register">Registro</Link></li>
+                    <li><Link to="/login">Login</Link></li>
+                    <li><Link to="/list">Listado</Link></li>
                 </ul>
             </nav>
         </header>
