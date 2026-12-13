@@ -106,14 +106,34 @@ div.centered{
     padding: 1rem;
     line-height: 1.5;
 }
+.formContainer{
+    display: flex;
+    justify-content: center;
+    padding: 5rem;
+}
 .formClass{
     display: flex;
     flex-direction: column;
+    border: 1px solid black;
+    padding: 5rem;
 }
 .formClass label{
     display: block;
+    margin: 0.25rem;
+}
+
+.formClass button{
+    margin: 0.25rem;
 }
 
 .footerClass{
     text-align: center;
+}
+.success{
+    color: green;
+    font-weight: bold;
+}
+.error{
+    color: red;
+    font-weight: bold;
 }
