@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { useNavigate } from "react-router";
 import useLocalStorage from "../hooks/useLocalStorage";
 import { login as loginRequest, getMe } from "../services/apiServices";
 import { UserContext } from "./UserContext";
@@ -9,6 +10,7 @@ import { UserContext } from "./UserContext";
  */
 function UserProvider({ children }) {
     const [session, setSession] = useLocalStorage("session", null);
+    const navigate = useNavigate();
     const token = session?.token ?? null;
     const user = session?.user ?? null;
 
@@ -45,6 +47,7 @@ function UserProvider({ children }) {
     // Con el token en la cabecera, cerrar sesión es simplemente olvidar el token
     function logout() {
         setSession(null);
+        navigate('/');
     }
 
     return (

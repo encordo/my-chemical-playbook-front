@@ -12,7 +12,7 @@ function Login() {
     const [isSending, setIsSending] = useState(false);
 
     // Si una página protegida nos ha mandado aquí, guarda en el state de dónde veníamos
-    const from = location.state?.from ?? "/";
+    const from = location.state?.from ?? "/profile";
     // Si venimos del registro, mostramos un aviso
     const justRegistered = location.state?.registered;
 
@@ -43,7 +43,7 @@ function Login() {
             return;
         }
         // replace: así el botón "atrás" no vuelve al login
-        navigate(from, { replace: true });
+        navigate("/profile", { replace: true });
     }
     return (
         <article className="formContainer">

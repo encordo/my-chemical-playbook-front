@@ -7,6 +7,7 @@ import Register from './pages/Register';
 import Login from './pages/Login';
 import ListExperiments from './pages/ListExperiments';
 import ExperimentPage from './pages/ExperimentPage';
+import Profile from './pages/Profile';
 
 const router = createBrowserRouter([
     {
@@ -18,8 +19,8 @@ const router = createBrowserRouter([
             { path: 'register', element: <Register /> },
             { path: 'login', element: <Login /> },
             { path: 'list', element: <ListExperiments /> },
-            { path: '/experiment/:id', element: <ExperimentPage />, errorElement: <ErrorPage />
-            }
+            { path: 'experiment/:id', element: <ExperimentPage />, errorElement: <ErrorPage />},
+            { path: 'profile', element: <Profile/>}
         ],
     }
 ]);
