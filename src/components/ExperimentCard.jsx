@@ -1,31 +1,28 @@
-import { useState } from "react";
 import { useNavigate } from "react-router";
 import { useUser } from "../context/UserContext";
 import { deleteExperiment } from '../services/apiServices';
 
-function ExperimentCard({ experiment }) {
+function ExperimentCard({ experiment, onDelete }) {
     const navigate = useNavigate();
     const { user, token } = useUser();
-    const [experimentList, setExperimentList] = useState([]);
 
     async function handleClick(option) {
         if (option === "File") {
             const idexp = experiment._id;
             navigate(`/experiment/${idexp}`);
         }
-        else if(option === "Edit"){
+/*         else if(option === "Edit"){
             //Cuando haya ventana para edición
-        }
+        } */
         else if(option === "Delete"){
-            if(confirm(`¿Está seguro de querer borrar este experimento?\n${experiment.title}`));
-            {
+            let confirmDelete = window.confirm(`¿Está seguro de querer borrar este experimento?\n${experiment.title}`);
+            if(confirmDelete){
                 const res = await deleteExperiment(experiment._id, token);
-                if(res.ok){
-                    setExperimentList(prev => prev.filter(exp => exp._id !== experiment._id));
-                }
-                else{
+                if(res.error){
                     console.log("Error al borrar el experimento:", res.error);
+                    return;
                 }
+                onDelete?.();
             }
         }
     }
@@ -45,10 +42,10 @@ function ExperimentCard({ experiment }) {
                 </button>
                 {user && user.admin &&
                     <>
-                        {" "}
+                       {/*  {" "}
                         <button className="buttonExperiment" onClick={() => handleClick("Edit")}>
                             Editar
-                        </button>
+                        </button> */}
                         {" "}
                         <button className="buttonExperiment" onClick={() => handleClick("Delete")}>
                             Borrar
