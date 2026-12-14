@@ -15,7 +15,7 @@ function HeaderComp() {
                     {/* Lo que se ve depende de si hay sesión */}
                     {user ? (
                         <>
-                            <li><NavLink to="/bugs/nuevo" >Nuevo experimento</NavLink></li>
+                            <li><NavLink to="/experiment/new" >Nuevo experimento</NavLink></li>
                             <li className="navbar__user">
                                 <span>Hola, {user.username}</span>{" "}
                                 <button className="buttonExperiment" onClick={logout}>Cerrar sesión</button>

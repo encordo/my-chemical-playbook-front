@@ -111,6 +111,12 @@ div.centered{
     padding: 1rem;
     margin: 1rem;
 }
+.formPack{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
 .formContainer{
     display: flex;
     justify-content: center;

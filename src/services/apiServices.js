@@ -76,7 +76,6 @@ function getMe(token) {
 
 // ---------- Experiments ----------
 
-/** @param {string|null} technology - Si viene, solo los bugs de esa tecnología (GET /bugs?technology=react) */
 function getAllExperiments(signal) {
     //const query = technology ? `?technology=${encodeURIComponent(technology)}` : "";
     return request(`/experiment`, { signal });
@@ -104,7 +103,7 @@ function deleteExperiment(id, token) {
 
 // ---------- ChemicalProduct ----------
 
-function addChemcialProduct(expId, chemicalProduct, token) {
+function addChemicalProduct(expId, chemicalProduct, token) {
     return request(`/experiment/${expId}/chemicalProduct`, { method: "POST", body: chemicalProduct, token });
 }
 
@@ -131,7 +130,7 @@ export {
     createExperiment,
     updateExperiment,
     deleteExperiment,
-    addChemcialProduct,
+    addChemicalProduct,
     deleteChemicalProduct,
     addInstrument,
     deleteInstrument

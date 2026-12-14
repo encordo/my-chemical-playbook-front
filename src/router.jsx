@@ -8,6 +8,7 @@ import Login from './pages/Login';
 import ListExperiments from './pages/ListExperiments';
 import ExperimentPage from './pages/ExperimentPage';
 import Profile from './pages/Profile';
+import NewExperimentForm from './pages/NewExperimentForm';
 
 const router = createBrowserRouter([
     {
@@ -20,7 +21,8 @@ const router = createBrowserRouter([
             { path: 'login', element: <Login /> },
             { path: 'list', element: <ListExperiments /> },
             { path: 'experiment/:id', element: <ExperimentPage />, errorElement: <ErrorPage />},
-            { path: 'profile', element: <Profile/>}
+            { path: 'profile', element: <Profile/>},
+            { path: 'experiment/new', element: <NewExperimentForm />}
         ],
     }
 ]);
