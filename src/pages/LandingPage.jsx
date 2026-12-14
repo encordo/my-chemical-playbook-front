@@ -3,7 +3,7 @@ function LandingPage(){
 
     return(
         <div style={{textAlign:"center"}}>
-            <img src={lpImage} alt="My Chemical Playbook" style={{width:"80%" ,height:"80%"}}/>
+            <img src={lpImage} alt="My Chemical Playbook" className="imgFront"/>
         </div>
         
     );
