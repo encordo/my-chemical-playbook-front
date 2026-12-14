@@ -133,12 +133,12 @@ p {
 
 .imgLogo {
     display: block;
-    width: clamp(4.5rem, 10vw, 7rem);
+    /* width: clamp(4.5rem, 10vw, 10rem); */
     height: clamp(4.5rem, 10vw, 7rem);
     flex: 0 0 auto;
     object-fit: cover;
     border: 3px solid rgb(255 254 250 / 85%);
-    border-radius: 50%;
+    border-radius: 5%;
     box-shadow: 0 0 0 4px rgb(255 254 250 / 12%);
 }
 
@@ -459,6 +459,22 @@ p {
 .footerClass p {
     margin: 0;
     font-size: 0.9rem;
+}
+
+.socialMedia {
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+    margin: 0.75rem 0 0;
+}
+.socialMedia a {
+    background: rgb(255 255 255);
+    border-radius: 10%;
+    padding: 0.35rem;
+}
+.socialMedia img{
+    width: 5rem;
+    height: 5rem;
 }
 
 .success {
