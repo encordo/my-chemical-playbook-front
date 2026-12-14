@@ -19,9 +19,6 @@ function ExperimentPage() {
                 if (res.error) {
                     throw new Error(res.error.message || 'Error al obtener el experimento.');
                 }
-                /*                 if (!Array.isArray(res.data)) {
-                                    throw new Error('La respuesta de la API no contiene una lista de experimentos.');
-                                } */
                 if (activo) {
                     setExperimento(res.data);
                 }
